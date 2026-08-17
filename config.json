@@ -1,0 +1,12 @@
+{
+  "http_addr": ":59596",
+  "tick_interval": "30s",
+  "fire_triage_timeout": "15m",
+  "track_interrupt_threshold": "30m",
+  "camera_verify_deadline": "48h",
+  "trespass_assign_deadline": "2h",
+  "fire_dedup_window": "5m",
+  "fire_dedup_radius": 500,
+  "offline_max_retry": 3,
+  "offline_retry_backoff": "5s"
+}
